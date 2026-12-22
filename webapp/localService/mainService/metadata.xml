@@ -1,0 +1,1891 @@
+<edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm" Version="4.0">
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ODM',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.ODM.v1" Alias="SAP__ODM"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+</edmx:Reference>
+<edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+<edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+</edmx:Reference>
+<edmx:DataServices>
+<Schema Namespace="com.sap.gateway.srvd.zwty_test.v0001" Alias="SAP__self">
+<Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+<EntityType Name="SuppliersType">
+<Key>
+<PropertyRef Name="Supplier"/>
+</Key>
+<Property Name="Supplier" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="SupplierAccountGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="SupplierName" Type="Edm.String" Nullable="false" MaxLength="80"/>
+<Property Name="SupplierFullName" Type="Edm.String" Nullable="false" MaxLength="220"/>
+<Property Name="BPSupplierName" Type="Edm.String" Nullable="false" MaxLength="81"/>
+<Property Name="BPSupplierFullName" Type="Edm.String" Nullable="false" MaxLength="163"/>
+<Property Name="BusinessPartnerName1" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerName2" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerName3" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerName4" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BPAddrCityName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BPAddrStreetName" Type="Edm.String" Nullable="false" MaxLength="60"/>
+<Property Name="AddressSearchTerm1" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="AddressSearchTerm2" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="DistrictName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="POBoxDeviatingCityName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerFormOfAddress" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="IsBusinessPurposeCompleted" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="CreatedByUser" Type="Edm.String" Nullable="false" MaxLength="12"/>
+<Property Name="CreationDate" Type="Edm.Date"/>
+<Property Name="IsOneTimeAccount" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AuthorizationGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="VATRegistration" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="AccountIsBlockedForPosting" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="TaxJurisdiction" Type="Edm.String" Nullable="false" MaxLength="15"/>
+<Property Name="SupplierStandardCarrierAccess" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="SupplierFwdAgentFreightGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="SupplierAgentProcedureGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="SupplIsSocialInsuranceRegtrd" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="SocialInsuranceActivityCode" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="SupplierCorporateGroup" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="Customer" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="Industry" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="TaxNumber1" Type="Edm.String" Nullable="false" MaxLength="16"/>
+<Property Name="TaxNumber2" Type="Edm.String" Nullable="false" MaxLength="11"/>
+<Property Name="TaxNumber3" Type="Edm.String" Nullable="false" MaxLength="18"/>
+<Property Name="TaxNumber4" Type="Edm.String" Nullable="false" MaxLength="18"/>
+<Property Name="TaxNumber5" Type="Edm.String" Nullable="false" MaxLength="60"/>
+<Property Name="TaxNumber6" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="PostingIsBlocked" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="PurchasingIsBlocked" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="InternationalLocationNumber1" Type="Edm.String" Nullable="false" MaxLength="7"/>
+<Property Name="InternationalLocationNumber2" Type="Edm.String" Nullable="false" MaxLength="5"/>
+<Property Name="InternationalLocationNumber3" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="AddressID" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="Region" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="OrganizationBPName1" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="OrganizationBPName2" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="CityName" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="PostalCode" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="StreetName" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="Country" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="ConcatenatedInternationalLocNo" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="SupplierProcurementBlock" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="SuplrQualityManagementSystem" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="SuplrQltyInProcmtCertfnValidTo" Type="Edm.Date"/>
+<Property Name="SupplierLanguage" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="AlternativePayeeAccountNumber" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="PhoneNumber1" Type="Edm.String" Nullable="false" MaxLength="16"/>
+<Property Name="FaxNumber" Type="Edm.String" Nullable="false" MaxLength="31"/>
+<Property Name="IsNaturalPerson" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="TaxNumberResponsible" Type="Edm.String" Nullable="false" MaxLength="18"/>
+<Property Name="UK_ContractorBusinessType" Type="Edm.String" Nullable="false" MaxLength="12"/>
+<Property Name="UK_PartnerTradingName" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="UK_PartnerTaxReference" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="UK_VerificationStatus" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="UK_VerificationNumber" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="UK_CompanyRegistrationNumber" Type="Edm.String" Nullable="false" MaxLength="8"/>
+<Property Name="UK_VerifiedTaxStatus" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="FormOfAddress" Type="Edm.String" Nullable="false" MaxLength="15"/>
+<Property Name="ReferenceAccountGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="VATLiability" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="ResponsibleType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="TaxNumberType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FiscalAddress" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="BusinessType" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="BirthDate" Type="Edm.Date"/>
+<Property Name="PaymentIsBlockedForSupplier" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="SortField" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="PhoneNumber2" Type="Edm.String" Nullable="false" MaxLength="16"/>
+<Property Name="DeletionIndicator" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="TaxInvoiceRepresentativeName" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="IndustryType" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="IN_GSTSupplierClassification" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="SuplrProofOfDelivRlvtCode" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="TradingPartner" Type="Edm.String" Nullable="false" MaxLength="6"/>
+<Property Name="BR_TaxIsSplit" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_PayerIsPayingToCarryOnEnt" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_IndividualIsUnder18" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_PaymentIsExceeding75" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_PaymentIsWhollyInputTaxed" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_PartnerIsSupplyWithoutGain" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_SupplierIsEntitledToABN" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_PaymentIsIncomeExempted" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_SupplyIsMadeAsPrivateHobby" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="AU_SupplyMadeIsOfDmstcNature" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="IsToBeAcceptedAtOrigin" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="BPIsEqualizationTaxSubject" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="BRSpcfcTaxBasePercentageCode" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="SupplierProfession" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="SuplrManufacturerExternalName" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="DataMediumExchangeIndicator" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="DataExchangeInstructionKey" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="SupplierIsSubRangeRelevant" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="TrainStationName" Type="Edm.String" Nullable="false" MaxLength="25"/>
+<Property Name="AlternativePayeeIsAllowed" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="PaytSlipWthRefSubscriber" Type="Edm.String" Nullable="false" MaxLength="11"/>
+<Property Name="TranspServiceAgentStstcGrp" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="SupplierIsPlantRelevant" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="SuplrTaxAuthorityAccountNumber" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="SuplrCarrierConfirmIsExpected" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="SupplierPlant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="FactoryCalendar" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="PaymentReason" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="SupplierCentralDeletionIsBlock" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="DataControllerSet" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="DataController1" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController2" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController3" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController4" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController5" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController6" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController7" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController8" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController9" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController10" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="SupplierTransportationChain" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="SupplierStagingTimeInDays" Type="Edm.Decimal" Nullable="false" Precision="3"/>
+<Property Name="SupplierSchedulingProcedure" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="CollectiveNumberingIsRelevant" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="BusinessPartnerPanNumber" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BPPanReferenceNumber" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BPPanValidFromDate" Type="Edm.Date"/>
+<Property Name="crtn" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="cnae" Type="Edm.String" Nullable="false" MaxLength="7"/>
+<Property Name="District" Type="Edm.String" Nullable="false" MaxLength="35"/>
+</EntityType>
+<EntityType Name="CustomersType">
+<Key>
+<PropertyRef Name="Customer"/>
+</Key>
+<Property Name="Customer" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="CustomerName" Type="Edm.String" Nullable="false" MaxLength="80"/>
+<Property Name="CustomerFullName" Type="Edm.String" Nullable="false" MaxLength="220"/>
+<Property Name="BPCustomerName" Type="Edm.String" Nullable="false" MaxLength="81"/>
+<Property Name="BPCustomerFullName" Type="Edm.String" Nullable="false" MaxLength="220"/>
+<Property Name="CreatedByUser" Type="Edm.String" Nullable="false" MaxLength="12"/>
+<Property Name="CreationDate" Type="Edm.Date"/>
+<Property Name="AddressID" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="CustomerClassification" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="VATRegistration" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="CustomerAccountGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="AuthorizationGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="DeliveryIsBlocked" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="PostingIsBlocked" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="BillingIsBlockedForCustomer" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="OrderIsBlockedForCustomer" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="InternationalLocationNumber1" Type="Edm.String" Nullable="false" MaxLength="7"/>
+<Property Name="IsOneTimeAccount" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="TaxJurisdiction" Type="Edm.String" Nullable="false" MaxLength="15"/>
+<Property Name="Industry" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="TaxNumberType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="TaxNumber1" Type="Edm.String" Nullable="false" MaxLength="16"/>
+<Property Name="TaxNumber2" Type="Edm.String" Nullable="false" MaxLength="11"/>
+<Property Name="TaxNumber3" Type="Edm.String" Nullable="false" MaxLength="18"/>
+<Property Name="TaxNumber4" Type="Edm.String" Nullable="false" MaxLength="18"/>
+<Property Name="TaxNumber5" Type="Edm.String" Nullable="false" MaxLength="60"/>
+<Property Name="TaxNumber6" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="CustomerCorporateGroup" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="Supplier" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="NielsenRegion" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="IndustryCode1" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="IndustryCode2" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="IndustryCode3" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="IndustryCode4" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="IndustryCode5" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="Country" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="OrganizationBPName1" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="OrganizationBPName2" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="CityName" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="PostalCode" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="StreetName" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="SortField" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="FaxNumber" Type="Edm.String" Nullable="false" MaxLength="31"/>
+<Property Name="BR_SUFRAMACode" Type="Edm.String" Nullable="false" MaxLength="9"/>
+<Property Name="Region" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="TelephoneNumber1" Type="Edm.String" Nullable="false" MaxLength="16"/>
+<Property Name="TelephoneNumber2" Type="Edm.String" Nullable="false" MaxLength="16"/>
+<Property Name="AlternativePayerAccount" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="DataMediumExchangeIndicator" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="VATLiability" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="IsBusinessPurposeCompleted" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="ResponsibleType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FiscalAddress" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="NFPartnerIsNaturalPerson" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="DeletionIndicator" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="Language" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="TradingPartner" Type="Edm.String" Nullable="false" MaxLength="6"/>
+<Property Name="DeliveryDateTypeRule" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="ExpressTrainStationName" Type="Edm.String" Nullable="false" MaxLength="25"/>
+<Property Name="TrainStationName" Type="Edm.String" Nullable="false" MaxLength="25"/>
+<Property Name="InternationalLocationNumber2" Type="Edm.String" Nullable="false" MaxLength="5"/>
+<Property Name="InternationalLocationNumber3" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="CityCode" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="County" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="CustomerHasUnloadingPoint" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="CustomerWorkingTimeCalendar" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="IsCompetitor" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="TaxInvoiceRepresentativeName" Type="Edm.String" Nullable="false" MaxLength="10"/>
+<Property Name="BusinessType" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="IndustryType" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="TW_CollvBillingIsSupported" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="AlternativePayeeIsAllowed" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="FreeDefinedAttribute01" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FreeDefinedAttribute02" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FreeDefinedAttribute03" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FreeDefinedAttribute04" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FreeDefinedAttribute05" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="FreeDefinedAttribute06" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="FreeDefinedAttribute07" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="FreeDefinedAttribute08" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="FreeDefinedAttribute09" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="FreeDefinedAttribute10" Type="Edm.String" Nullable="false" MaxLength="3"/>
+<Property Name="PaymentReason" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="CustomerConditionGroup1" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="CustomerConditionGroup2" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="CustomerConditionGroup3" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="CustomerConditionGroup4" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="CustomerConditionGroup5" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="IsSalesProspect" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="PaymentIsBlockedForCustomer" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="IsConsumer" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="DataControllerSet" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="DataController1" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController2" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController3" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController4" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController5" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController6" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController7" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController8" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController9" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="DataController10" Type="Edm.String" Nullable="false" MaxLength="30"/>
+<Property Name="BusinessPartnerName1" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerName2" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerName3" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerName4" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BPAddrCityName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BPAddrStreetName" Type="Edm.String" Nullable="false" MaxLength="60"/>
+<Property Name="AddressSearchTerm1" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="AddressSearchTerm2" Type="Edm.String" Nullable="false" MaxLength="20"/>
+<Property Name="DistrictName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="POBoxDeviatingCityName" Type="Edm.String" Nullable="false" MaxLength="40"/>
+<Property Name="BusinessPartnerFormOfAddress" Type="Edm.String" Nullable="false" MaxLength="4"/>
+<Property Name="TaxDeclarationType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="CustomerDistict" Type="Edm.String" Nullable="false" MaxLength="35"/>
+<Property Name="ICMSTaxpayer" Type="Edm.String" Nullable="false" MaxLength="2"/>
+<Property Name="CNAE" Type="Edm.String" Nullable="false" MaxLength="7"/>
+<Property Name="CustomerCentralDeletionIsBlock" Type="Edm.Boolean" Nullable="false"/>
+<Property Name="CRTNumber" Type="Edm.String" Nullable="false" MaxLength="1"/>
+<Property Name="RICNumber" Type="Edm.String" Nullable="false" MaxLength="11"/>
+<Property Name="ForeignNationalRegistration" Type="Edm.String" Nullable="false" MaxLength="10"/>
+</EntityType>
+<EntityContainer Name="Container">
+<EntitySet Name="Customers" EntityType="com.sap.gateway.srvd.zwty_test.v0001.CustomersType"/>
+<EntitySet Name="Suppliers" EntityType="com.sap.gateway.srvd.zwty_test.v0001.SuppliersType"/>
+</EntityContainer>
+<Annotations Target="SAP__self.SuppliersType/Supplier">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Supplier"/>
+<Annotation Term="SAP__common.QuickInfo" String="Account Number of Supplier"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LIFNR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierAccountGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Account group"/>
+<Annotation Term="SAP__common.Heading" String="Group"/>
+<Annotation Term="SAP__common.QuickInfo" String="Vendor account group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KTOKK"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierFullName">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Supplier Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Supplier Full Name"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AddressSearchTerm1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Search Term 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_SORT1"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AddressSearchTerm2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Search Term 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_SORT2"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessPartnerFormOfAddress">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Title Key"/>
+<Annotation Term="SAP__common.Heading" String="Key"/>
+<Annotation Term="SAP__common.QuickInfo" String="Form-of-Address Key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_TITLE"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/IsBusinessPurposeCompleted">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Purpose Completed"/>
+<Annotation Term="SAP__common.Heading" String="Business Purpose Completed Flag"/>
+<Annotation Term="SAP__common.QuickInfo" String="Business Purpose Completed Flag"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CVP_XBLCK"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/CreatedByUser">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Created By"/>
+<Annotation Term="SAP__common.QuickInfo" String="Name of Accounting Clerk Responsible for Adding the Object"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ERNAM_RF"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AuthorizationGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Authorization"/>
+<Annotation Term="SAP__common.Heading" String="AuGr"/>
+<Annotation Term="SAP__common.QuickInfo" String="Authorization Group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRGRU"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/VATRegistration">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="VAT Registration No."/>
+<Annotation Term="SAP__common.QuickInfo" String="VAT Registration Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCEG"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxJurisdiction">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Jurisdiction"/>
+<Annotation Term="SAP__common.Heading" String="Tax Jur."/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=TXJCD"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierStandardCarrierAccess">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="SCAC"/>
+<Annotation Term="SAP__common.QuickInfo" String="Standard carrier access code"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SCACD"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierFwdAgentFreightGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Carrier freight grp"/>
+<Annotation Term="SAP__common.Heading" String="CarFrgtG"/>
+<Annotation Term="SAP__common.QuickInfo" String="Forwarding agent freight group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SFRGR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierAgentProcedureGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="ServAgntProcGrp"/>
+<Annotation Term="SAP__common.Heading" String="SAGr"/>
+<Annotation Term="SAP__common.QuickInfo" String="Service agent procedure group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=DLGRP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SocialInsuranceActivityCode">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Social Ins. Code"/>
+<Annotation Term="SAP__common.Heading" String="SI Code"/>
+<Annotation Term="SAP__common.QuickInfo" String="Activity Code for Social Insurance"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1AACTSS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierCorporateGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Group key"/>
+<Annotation Term="SAP__common.Heading" String="Group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KONZS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/Customer">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Customer"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KUNNR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/Industry">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry"/>
+<Annotation Term="SAP__common.Heading" String="Indust."/>
+<Annotation Term="SAP__common.QuickInfo" String="Industry Key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRSCH"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumber1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD1"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumber2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD2"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumber3">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 3"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD3"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumber4">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 4"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD4"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumber5">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 5"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD5"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumber6">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 6"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD6"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/InternationalLocationNumber1">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Int. location no. 1"/>
+<Annotation Term="SAP__common.Heading" String="ILN 1"/>
+<Annotation Term="SAP__common.QuickInfo" String="International location number (part 1)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BBBNR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/InternationalLocationNumber2">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Int. location no. 2"/>
+<Annotation Term="SAP__common.Heading" String="ILN 2"/>
+<Annotation Term="SAP__common.QuickInfo" String="International location number (Part 2)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BBSNR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/InternationalLocationNumber3">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Check digit"/>
+<Annotation Term="SAP__common.QuickInfo" String="Check digit for the international location number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BUBKZ"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AddressID">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Address"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ADRNR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/Region">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Region"/>
+<Annotation Term="SAP__common.Heading" String="Rg"/>
+<Annotation Term="SAP__common.QuickInfo" String="Region (State, Province, County)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=REGIO"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PostalCode">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Postal Code"/>
+<Annotation Term="SAP__common.Heading" String="PostalCode"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=PSTLZ"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/Country">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Country/Region Key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LAND1_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierProcurementBlock">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Block Function"/>
+<Annotation Term="SAP__common.Heading" String="BF"/>
+<Annotation Term="SAP__common.QuickInfo" String="Function That Will Be Blocked"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=QSPERRFKT"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SuplrQualityManagementSystem">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Actual QM System"/>
+<Annotation Term="SAP__common.QuickInfo" String="Supplier's QM System"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=QSSYS_IST"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AlternativePayeeAccountNumber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Alternative Payee"/>
+<Annotation Term="SAP__common.Heading" String="Alt. Payee"/>
+<Annotation Term="SAP__common.QuickInfo" String="Account Number of the Alternative Payee"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LNRZA"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/IsNaturalPerson">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Natural Person"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STKZN"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumberResponsible">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number"/>
+<Annotation Term="SAP__common.QuickInfo" String="Tax Number at Responsible Tax Authority"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STENR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_PartnerTaxReference">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Partner's UTR"/>
+<Annotation Term="SAP__common.Heading" String="Prtnr UTR"/>
+<Annotation Term="SAP__common.QuickInfo" String="Partner's Unique Tax Reference (UTR)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CIS_PARTNER_UTR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_VerificationStatus">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Verification Status"/>
+<Annotation Term="SAP__common.Heading" String="Verif Stat"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CIS_VFNSTATUS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_VerificationNumber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Verification Number"/>
+<Annotation Term="SAP__common.Heading" String="Verif No."/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=GB_CIS_SC_VFNNUM"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_VerifiedTaxStatus">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Status"/>
+<Annotation Term="SAP__common.QuickInfo" String="Tax Status of the Verified Subcontractor"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CIS_VFN_ID"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/ReferenceAccountGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Reference Acct Group"/>
+<Annotation Term="SAP__common.Heading" String="RefGr."/>
+<Annotation Term="SAP__common.QuickInfo" String="Reference Account Group for One-Time Account (Vendor)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KTOCK"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/ResponsibleType">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Type"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1AFITP_D"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxNumberType">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax number type"/>
+<Annotation Term="SAP__common.Heading" String="Tax no.ty."/>
+<Annotation Term="SAP__common.QuickInfo" String="Tax Number Type"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1ATOID"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/FiscalAddress">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Fiscal address"/>
+<Annotation Term="SAP__common.Heading" String="Fisc.addr."/>
+<Annotation Term="SAP__common.QuickInfo" String="Account number of the master record with fiscal address"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FISKN_K"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SortField">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Search term"/>
+<Annotation Term="SAP__common.Heading" String="SearchTerm"/>
+<Annotation Term="SAP__common.QuickInfo" String="Sort field"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SORTL"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/IN_GSTSupplierClassification">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="GST Ven Class."/>
+<Annotation Term="SAP__common.Heading" String="GST Vendor Classification"/>
+<Annotation Term="SAP__common.QuickInfo" String="Vendor Classification for GST"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1IGTAKLD"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SuplrProofOfDelivRlvtCode">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Relevant for POD"/>
+<Annotation Term="SAP__common.Heading" String="POD-Rel."/>
+<Annotation Term="SAP__common.QuickInfo" String="Supplier indicator relevant for proof of delivery"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=PODKZB"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TradingPartner">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Trading Partner No."/>
+<Annotation Term="SAP__common.Heading" String="Tr.Prt"/>
+<Annotation Term="SAP__common.QuickInfo" String="Company ID of Trading Partner"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=RASSC"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BRSpcfcTaxBasePercentageCode">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Tax Base"/>
+<Annotation Term="SAP__common.QuickInfo" String="Tax Base in Percentage"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=TAXBS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SuplrManufacturerExternalName">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Ext. manufacturer"/>
+<Annotation Term="SAP__common.Heading" String="Ex. manuf."/>
+<Annotation Term="SAP__common.QuickInfo" String="External manufacturer code name or number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=EMNFR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataMediumExchangeIndicator">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="DME Recipient Code"/>
+<Annotation Term="SAP__common.Heading" String="R"/>
+<Annotation Term="SAP__common.QuickInfo" String="Recipient Code for Data Medium Exchange"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=DTAMS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataExchangeInstructionKey">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Instruction Key"/>
+<Annotation Term="SAP__common.Heading" String="IK"/>
+<Annotation Term="SAP__common.QuickInfo" String="Instruction Key for Data Medium Exchange"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=DTAWS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PaytSlipWthRefSubscriber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="PBC/ISR Number"/>
+<Annotation Term="SAP__common.Heading" String="ISR Number"/>
+<Annotation Term="SAP__common.QuickInfo" String="ISR Subscriber Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ESRNR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TranspServiceAgentStstcGrp">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Stat.grp, agent"/>
+<Annotation Term="SAP__common.Heading" String="StGSA"/>
+<Annotation Term="SAP__common.QuickInfo" String="Shipment: statistics group, transportation service agent"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STGDL"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SuplrTaxAuthorityAccountNumber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Office"/>
+<Annotation Term="SAP__common.QuickInfo" String="Account Number of Master Record of Tax Office Responsible"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FISKU"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SuplrCarrierConfirmIsExpected">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Carrier confirmation"/>
+<Annotation Term="SAP__common.Heading" String="CC"/>
+<Annotation Term="SAP__common.QuickInfo" String="Carrier confirmation is expected"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=%2FSPE%2FCARRIER_CNF"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierPlant">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Plant"/>
+<Annotation Term="SAP__common.Heading" String="Plnt"/>
+<Annotation Term="SAP__common.QuickInfo" String="Plant (Own or External)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WERKS_EXT"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/FactoryCalendar">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Factory Calendar"/>
+<Annotation Term="SAP__common.Heading" String="Cal"/>
+<Annotation Term="SAP__common.QuickInfo" String="Factory calendar key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FABKL"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PaymentReason">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Payment Reason"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FARP_PAYT_RSN"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataControllerSet">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Ctrlr. Set"/>
+<Annotation Term="SAP__common.Heading" String="Data Controller Set Flag"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller Set Flag"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_XDCSET"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController3">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController4">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController5">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController6">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController7">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController8">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController9">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DataController10">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierTransportationChain">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Transportation Chain"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WRF_PSCD_TC_ID"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierSchedulingProcedure">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Scheduling Procedure"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WRF_PSCD_SCHED_TYPE"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessPartnerPanNumber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="PAN"/>
+<Annotation Term="SAP__common.Heading" String="Permanent account number"/>
+<Annotation Term="SAP__common.QuickInfo" String="Permanent Account Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1IPANNO"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPPanReferenceNumber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="PAN Reference Number"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/crtn">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="CRT Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BCRTN"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/cnae">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="CNAE"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BCNAE"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType">
+<Annotation Term="SAP__common.Label" String="Supplier"/>
+<Annotation Term="SAP__UI.PresentationVariant" Qualifier="PVServices">
+<Record>
+<PropertyValue Property="Visualizations">
+<Collection>
+<AnnotationPath>@SAP__UI.LineItem</AnnotationPath>
+</Collection>
+</PropertyValue>
+</Record>
+</Annotation>
+<Annotation Term="SAP__UI.SelectionPresentationVariant" Qualifier="Services">
+<Record>
+<PropertyValue Property="Text" String="Services"/>
+<PropertyValue Property="SelectionVariant" Path="@SAP__UI.SelectionVariant#SVServices"/>
+<PropertyValue Property="PresentationVariant" Path="@SAP__UI.PresentationVariant#PVServices"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__UI.SelectionVariant" Qualifier="SVServices">
+<Record>
+<PropertyValue Property="Text" String="Services"/>
+</Record>
+</Annotation>
+</Annotations>
+<Annotations Target="SAP__self.Container/Suppliers">
+<Annotation Term="SAP__capabilities.SearchRestrictions">
+<Record>
+<PropertyValue Property="Searchable" Bool="false"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.InsertRestrictions">
+<Record>
+<PropertyValue Property="Insertable" Bool="false"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.DeleteRestrictions">
+<Record>
+<PropertyValue Property="Deletable" Bool="false"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.UpdateRestrictions">
+<Record>
+<PropertyValue Property="Updatable" Bool="false"/>
+<PropertyValue Property="QueryOptions">
+<Record>
+<PropertyValue Property="SelectSupported" Bool="true"/>
+</Record>
+</PropertyValue>
+</Record>
+</Annotation>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/Customer">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Customer"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KUNNR"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerFullName">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Customer Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Full Name"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BPCustomerFullName">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Customer Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Full Name"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CreatedByUser">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Created By"/>
+<Annotation Term="SAP__common.QuickInfo" String="Name of Accounting Clerk Responsible for Adding the Object"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ERNAM_RF"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/AddressID">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Address"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ADRNR"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerClassification">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Customer Classific."/>
+<Annotation Term="SAP__common.Heading" String="Cl"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Classification"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KUKLA"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/VATRegistration">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="VAT Registration No."/>
+<Annotation Term="SAP__common.QuickInfo" String="VAT Registration Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCEG"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerAccountGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Account group"/>
+<Annotation Term="SAP__common.Heading" String="Group"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Account Group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KTOKD"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/AuthorizationGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Authorization"/>
+<Annotation Term="SAP__common.Heading" String="AuGr"/>
+<Annotation Term="SAP__common.QuickInfo" String="Authorization Group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRGRU"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DeliveryIsBlocked">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Delivery block"/>
+<Annotation Term="SAP__common.Heading" String="DlvBl"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central delivery block for the customer"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LIFSD_X"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BillingIsBlockedForCustomer">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Billing block"/>
+<Annotation Term="SAP__common.Heading" String="BlBlk"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central billing block for customer"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FAKSD_X"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/OrderIsBlockedForCustomer">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Order block"/>
+<Annotation Term="SAP__common.Heading" String="OrBlk"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central order block for customer"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AUFSD_X"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/InternationalLocationNumber1">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Int. location no. 1"/>
+<Annotation Term="SAP__common.Heading" String="ILN 1"/>
+<Annotation Term="SAP__common.QuickInfo" String="International location number (part 1)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BBBNR"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxJurisdiction">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Jurisdiction"/>
+<Annotation Term="SAP__common.Heading" String="Tax Jur."/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=TXJCD"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/Industry">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry"/>
+<Annotation Term="SAP__common.Heading" String="Indust."/>
+<Annotation Term="SAP__common.QuickInfo" String="Industry Key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRSCH"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumberType">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax number type"/>
+<Annotation Term="SAP__common.Heading" String="Tax no.ty."/>
+<Annotation Term="SAP__common.QuickInfo" String="Tax Number Type"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1ATOID"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumber1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD1"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumber2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumber3">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 3"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD3"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumber4">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 4"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD4"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumber5">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 5"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD5"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxNumber6">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Number 6"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STCD6"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerCorporateGroup">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Group key"/>
+<Annotation Term="SAP__common.Heading" String="Group"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KONZS"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/Supplier">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Supplier"/>
+<Annotation Term="SAP__common.QuickInfo" String="Account Number of Supplier"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LIFNR"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/NielsenRegion">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Nielsen indicator"/>
+<Annotation Term="SAP__common.Heading" String="NS"/>
+<Annotation Term="SAP__common.QuickInfo" String="Nielsen ID"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NIELS"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IndustryCode1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry code 1"/>
+<Annotation Term="SAP__common.Heading" String="Ind.code 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRAN1_D"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IndustryCode2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry code 2"/>
+<Annotation Term="SAP__common.Heading" String="Ind.code 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRAN2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IndustryCode3">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry code 3"/>
+<Annotation Term="SAP__common.Heading" String="Ind.code 3"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRAN3"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IndustryCode4">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry code 4"/>
+<Annotation Term="SAP__common.Heading" String="Ind.code 4"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRAN4"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IndustryCode5">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Industry code 5"/>
+<Annotation Term="SAP__common.Heading" String="Ind.code 5"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BRAN5"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/Country">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Country/Region Key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LAND1_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/PostalCode">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Postal Code"/>
+<Annotation Term="SAP__common.Heading" String="PostalCode"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=PSTLZ"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/SortField">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Search term"/>
+<Annotation Term="SAP__common.Heading" String="SearchTerm"/>
+<Annotation Term="SAP__common.QuickInfo" String="Sort field"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SORTL"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BR_SUFRAMACode">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Suframa Code"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BSUFRAMA"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/Region">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Region"/>
+<Annotation Term="SAP__common.Heading" String="Rg"/>
+<Annotation Term="SAP__common.QuickInfo" String="Region (State, Province, County)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=REGIO"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/AlternativePayerAccount">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Alternative Payer"/>
+<Annotation Term="SAP__common.Heading" String="Alt. Payer"/>
+<Annotation Term="SAP__common.QuickInfo" String="Account Number of an Alternative Payer"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KNRZA"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataMediumExchangeIndicator">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="DME Recipient Code"/>
+<Annotation Term="SAP__common.Heading" String="R"/>
+<Annotation Term="SAP__common.QuickInfo" String="Recipient Code for Data Medium Exchange"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=DTAMS"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IsBusinessPurposeCompleted">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Purpose Completed"/>
+<Annotation Term="SAP__common.Heading" String="Business Purpose Completed Flag"/>
+<Annotation Term="SAP__common.QuickInfo" String="Business Purpose Completed Flag"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CVP_XBLCK"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/ResponsibleType">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Type"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1AFITP_D"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FiscalAddress">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Fiscal address"/>
+<Annotation Term="SAP__common.Heading" String="Fisc.addr."/>
+<Annotation Term="SAP__common.QuickInfo" String="Account number of the master record with the fiscal address"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FISKN_D"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/NFPartnerIsNaturalPerson">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Natural Person"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STKZN"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TradingPartner">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Trading Partner No."/>
+<Annotation Term="SAP__common.Heading" String="Tr.Prt"/>
+<Annotation Term="SAP__common.QuickInfo" String="Company ID of Trading Partner"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=RASSC"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DeliveryDateTypeRule">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Deliv Date Rule"/>
+<Annotation Term="SAP__common.Heading" String="DlvDteRule"/>
+<Annotation Term="SAP__common.QuickInfo" String="Delivery Date Rule"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SD_DELIVERY_DATE_TYPE_RULE"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/InternationalLocationNumber2">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Int. location no. 2"/>
+<Annotation Term="SAP__common.Heading" String="ILN 2"/>
+<Annotation Term="SAP__common.QuickInfo" String="International location number (Part 2)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BBSNR"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/InternationalLocationNumber3">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="Check digit"/>
+<Annotation Term="SAP__common.QuickInfo" String="Check digit for the international location number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BUBKZ"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CityCode">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="City Code"/>
+<Annotation Term="SAP__common.Heading" String="Code"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CITYC"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/County">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="County Code"/>
+<Annotation Term="SAP__common.Heading" String="CCd"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=COUNC"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerWorkingTimeCalendar">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Working times"/>
+<Annotation Term="SAP__common.Heading" String="Working time calendar"/>
+<Annotation Term="SAP__common.QuickInfo" String="Working Time Calendar"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TW_CollvBillingIsSupported">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Consolidated Invoic."/>
+<Annotation Term="SAP__common.Heading" String="Consolidated Invoicing for Taiwan"/>
+<Annotation Term="SAP__common.QuickInfo" String="Consolidated Invoicing for Taiwan"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=TWGUI_CONSOLIDATE_INVOICE"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute01">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 1"/>
+<Annotation Term="SAP__common.Heading" String="A1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR1"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute02">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 2"/>
+<Annotation Term="SAP__common.Heading" String="A2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute03">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 3"/>
+<Annotation Term="SAP__common.Heading" String="A3"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR3"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute04">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 4"/>
+<Annotation Term="SAP__common.Heading" String="A4"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR4"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute05">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 5"/>
+<Annotation Term="SAP__common.Heading" String="A5"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR5"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute06">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 6"/>
+<Annotation Term="SAP__common.Heading" String="A6"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR6"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute07">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 7"/>
+<Annotation Term="SAP__common.Heading" String="A7"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR7"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute08">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 8"/>
+<Annotation Term="SAP__common.Heading" String="A8"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR8"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute09">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 9"/>
+<Annotation Term="SAP__common.Heading" String="A9"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR9"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FreeDefinedAttribute10">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Attribute 10"/>
+<Annotation Term="SAP__common.Heading" String="A10"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KATR10"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/PaymentReason">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Payment Reason"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=FARP_PAYT_RSN"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerConditionGroup1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Condition group 1"/>
+<Annotation Term="SAP__common.Heading" String="CGr1"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer condition group 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KDKG1"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerConditionGroup2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Condition group 2"/>
+<Annotation Term="SAP__common.Heading" String="CGr2"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer condition group 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KDKG2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerConditionGroup3">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Condition group 3"/>
+<Annotation Term="SAP__common.Heading" String="CGr3"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer condition group 3"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KDKG3"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerConditionGroup4">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Condition group 4"/>
+<Annotation Term="SAP__common.Heading" String="CGr4"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer condition group 4"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KDKG4"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerConditionGroup5">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Condition group 5"/>
+<Annotation Term="SAP__common.Heading" String="CGr5"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer condition group 5"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=KDKG5"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IsSalesProspect">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Prospect"/>
+<Annotation Term="SAP__common.Heading" String="I"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Sales prospect"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataControllerSet">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Ctrlr. Set"/>
+<Annotation Term="SAP__common.Heading" String="Data Controller Set Flag"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller Set Flag"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_XDCSET"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController3">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController4">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController5">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController6">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController7">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController8">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController9">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DataController10">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Data Controller"/>
+<Annotation Term="SAP__common.QuickInfo" String="BP: Data Controller (Internal Use Only)"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BU_DATA_CONTROLLER"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/AddressSearchTerm1">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Search Term 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_SORT1"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/AddressSearchTerm2">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Search Term 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_SORT2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BusinessPartnerFormOfAddress">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Title Key"/>
+<Annotation Term="SAP__common.Heading" String="Key"/>
+<Annotation Term="SAP__common.QuickInfo" String="Form-of-Address Key"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_TITLE"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxDeclarationType">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Tax Declaration Type"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BTDT"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/ICMSTaxpayer">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="ICMS Taxpayer"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BICMSTAXPAY"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CNAE">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="CNAE"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BCNAE"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CRTNumber">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="CRT Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BCRTN"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/RICNumber">
+<Annotation Term="SAP__common.IsDigitSequence"/>
+<Annotation Term="SAP__common.Label" String="RIC Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BRIC"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/ForeignNationalRegistration">
+<Annotation Term="SAP__common.IsUpperCase"/>
+<Annotation Term="SAP__common.Label" String="Foreign National Reg"/>
+<Annotation Term="SAP__common.Heading" String="Foreign National Registration"/>
+<Annotation Term="SAP__common.QuickInfo" String="Foreign National Registration"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BRNE"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType">
+<Annotation Term="SAP__common.Label" String="Customer"/>
+<Annotation Term="SAP__UI.SelectionVariant" Qualifier="Parts">
+<Record>
+<PropertyValue Property="Text" String="Parts"/>
+</Record>
+</Annotation>
+</Annotations>
+<Annotations Target="SAP__self.Container/Customers">
+<Annotation Term="SAP__capabilities.SearchRestrictions">
+<Record>
+<PropertyValue Property="Searchable" Bool="false"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.InsertRestrictions">
+<Record>
+<PropertyValue Property="Insertable" Bool="false"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.DeleteRestrictions">
+<Record>
+<PropertyValue Property="Deletable" Bool="false"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.UpdateRestrictions">
+<Record>
+<PropertyValue Property="Updatable" Bool="false"/>
+<PropertyValue Property="QueryOptions">
+<Record>
+<PropertyValue Property="SelectSupported" Bool="true"/>
+</Record>
+</PropertyValue>
+</Record>
+</Annotation>
+</Annotations>
+<Annotations Target="SAP__self.Container">
+<Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+<Annotation Term="SAP__capabilities.FilterFunctions">
+<Collection>
+<String>eq</String>
+<String>ne</String>
+<String>gt</String>
+<String>ge</String>
+<String>lt</String>
+<String>le</String>
+<String>and</String>
+<String>or</String>
+<String>contains</String>
+<String>startswith</String>
+<String>endswith</String>
+<String>any</String>
+<String>all</String>
+</Collection>
+</Annotation>
+<Annotation Term="SAP__capabilities.SupportedFormats">
+<Collection>
+<String>application/json</String>
+<String>application/pdf</String>
+</Collection>
+</Annotation>
+<Annotation Term="SAP__PDF.Features">
+<Record>
+<PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+<PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+<PropertyValue Property="ArchiveFormat" Bool="true"/>
+<PropertyValue Property="Border" Bool="true"/>
+<PropertyValue Property="CoverPage" Bool="true"/>
+<PropertyValue Property="FitToPage" Bool="true"/>
+<PropertyValue Property="FontName" Bool="true"/>
+<PropertyValue Property="FontSize" Bool="true"/>
+<PropertyValue Property="HeaderFooter" Bool="true"/>
+<PropertyValue Property="IANATimezoneFormat" Bool="true"/>
+<PropertyValue Property="Margin" Bool="true"/>
+<PropertyValue Property="Padding" Bool="true"/>
+<PropertyValue Property="ResultSizeDefault" Int="20000"/>
+<PropertyValue Property="ResultSizeMaximum" Int="20000"/>
+<PropertyValue Property="Signature" Bool="true"/>
+<PropertyValue Property="TextDirectionLayout" Bool="true"/>
+<PropertyValue Property="Treeview" Bool="true"/>
+<PropertyValue Property="UploadToFileShare" Bool="true"/>
+</Record>
+</Annotation>
+<Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+<Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierName">
+<Annotation Term="SAP__common.Label" String="Name of Supplier"/>
+<Annotation Term="SAP__common.Heading" String="Supplier"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPSupplierName">
+<Annotation Term="SAP__common.Label" String="Supplier Name"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPSupplierFullName">
+<Annotation Term="SAP__common.Label" String="Supplier Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Supplier Full Name"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessPartnerName1">
+<Annotation Term="SAP__common.Label" String="Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Name 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_NAME1"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessPartnerName2">
+<Annotation Term="SAP__common.Label" String="Name 2"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessPartnerName3">
+<Annotation Term="SAP__common.Label" String="Name 3"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessPartnerName4">
+<Annotation Term="SAP__common.Label" String="Name 4"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPAddrCityName">
+<Annotation Term="SAP__common.Label" String="City"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_CITY1"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPAddrStreetName">
+<Annotation Term="SAP__common.Label" String="Street"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_STREET"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DistrictName">
+<Annotation Term="SAP__common.Label" String="District"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_CITY2"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/POBoxDeviatingCityName">
+<Annotation Term="SAP__common.Label" String="PO Box City"/>
+<Annotation Term="SAP__common.QuickInfo" String="PO Box city"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_POBXLOC"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/CreationDate">
+<Annotation Term="SAP__common.Label" String="Created On"/>
+<Annotation Term="SAP__common.Heading" String="Date"/>
+<Annotation Term="SAP__common.QuickInfo" String="Record Created On"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ERDAT_RF"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/IsOneTimeAccount">
+<Annotation Term="SAP__common.Label" String="One-time account"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Is the account a one-time account?"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=XCPDK"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AccountIsBlockedForPosting">
+<Annotation Term="SAP__common.Label" String="Posting Block"/>
+<Annotation Term="SAP__common.Heading" String="B"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central posting block"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SPERB_X"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplIsSocialInsuranceRegtrd">
+<Annotation Term="SAP__common.Label" String="Social Insurance"/>
+<Annotation Term="SAP__common.Heading" String="Soc. Ins."/>
+<Annotation Term="SAP__common.QuickInfo" String="Registered for Social Insurance"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1AREGSS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PostingIsBlocked">
+<Annotation Term="SAP__common.Label" String="Posting Block"/>
+<Annotation Term="SAP__common.Heading" String="B"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central posting block"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SPERB_X"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PurchasingIsBlocked">
+<Annotation Term="SAP__common.Label" String="Purch. block"/>
+<Annotation Term="SAP__common.Heading" String="B"/>
+<Annotation Term="SAP__common.QuickInfo" String="Centrally imposed purchasing block"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SPERM_X"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/OrganizationBPName1">
+<Annotation Term="SAP__common.Label" String="Name"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NAME1_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/OrganizationBPName2">
+<Annotation Term="SAP__common.Label" String="Name 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NAME2_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/CityName">
+<Annotation Term="SAP__common.Label" String="City"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ORT01_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/StreetName">
+<Annotation Term="SAP__common.Label" String="Street"/>
+<Annotation Term="SAP__common.QuickInfo" String="Street and House Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STRAS_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/ConcatenatedInternationalLocNo">
+<Annotation Term="SAP__common.Label" String="Int. Location No."/>
+<Annotation Term="SAP__common.Heading" String="International Location Number"/>
+<Annotation Term="SAP__common.QuickInfo" String="Cocatenated International Location Number"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SuplrQltyInProcmtCertfnValidTo">
+<Annotation Term="SAP__common.Label" String="QM System Valid To"/>
+<Annotation Term="SAP__common.Heading" String="Dat"/>
+<Annotation Term="SAP__common.QuickInfo" String="Validity Date of Certification"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=QQSSYSDAT"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierLanguage">
+<Annotation Term="SAP__common.Label" String="Language Key"/>
+<Annotation Term="SAP__common.Heading" String="Language"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SPRAS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PhoneNumber1">
+<Annotation Term="SAP__common.Label" String="Telephone 1"/>
+<Annotation Term="SAP__common.QuickInfo" String="First telephone number"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/FaxNumber">
+<Annotation Term="SAP__common.Label" String="Fax Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=TELFX"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_ContractorBusinessType">
+<Annotation Term="SAP__common.Label" String="Business Type"/>
+<Annotation Term="SAP__common.Heading" String="Business T"/>
+<Annotation Term="SAP__common.QuickInfo" String="Subcontractor's Business Type"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CIS_CATEGORY"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_PartnerTradingName">
+<Annotation Term="SAP__common.Label" String="Prtnr's Trading Name"/>
+<Annotation Term="SAP__common.Heading" String="Prtnr Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Partner's Trading Name"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=CIS_PARTNER_NAME"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/UK_CompanyRegistrationNumber">
+<Annotation Term="SAP__common.Label" String="Comp. House Reg. No."/>
+<Annotation Term="SAP__common.Heading" String="Companies House Registration Number"/>
+<Annotation Term="SAP__common.QuickInfo" String="Companies House Registration Number"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/FormOfAddress">
+<Annotation Term="SAP__common.Label" String="Title"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/VATLiability">
+<Annotation Term="SAP__common.Label" String="Liable for VAT"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STKZU"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BusinessType">
+<Annotation Term="SAP__common.Label" String="Type of Business"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=GESTYP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BirthDate">
+<Annotation Term="SAP__common.Label" String="Date of Birth"/>
+<Annotation Term="SAP__common.Heading" String="Birth Date"/>
+<Annotation Term="SAP__common.QuickInfo" String="Date of Birth of the Person Subject to Withholding Tax"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PaymentIsBlockedForSupplier">
+<Annotation Term="SAP__common.Label" String="Payment block"/>
+<Annotation Term="SAP__common.QuickInfo" String="Payment Block"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/PhoneNumber2">
+<Annotation Term="SAP__common.Label" String="Telephone 2"/>
+<Annotation Term="SAP__common.QuickInfo" String="Second telephone number"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/DeletionIndicator">
+<Annotation Term="SAP__common.Label" String="Deletion Flag"/>
+<Annotation Term="SAP__common.Heading" String="DelF"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central Deletion Flag for Master Record"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LOEVM_X"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TaxInvoiceRepresentativeName">
+<Annotation Term="SAP__common.Label" String="Rep's Name"/>
+<Annotation Term="SAP__common.Heading" String="Name of Representative"/>
+<Annotation Term="SAP__common.QuickInfo" String="Name of Representative"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=REPRES"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/IndustryType">
+<Annotation Term="SAP__common.Label" String="Type of Industry"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=INDTYP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BR_TaxIsSplit">
+<Annotation Term="SAP__common.Label" String="Tax split"/>
+<Annotation Term="SAP__common.Heading" String="S"/>
+<Annotation Term="SAP__common.QuickInfo" String="Tax Split"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=J_1BINDEQU"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_PayerIsPayingToCarryOnEnt">
+<Annotation Term="SAP__common.Label" String="Enterprise in AU"/>
+<Annotation Term="SAP__common.Heading" String="Not making payment in course of carrying ent. in AU"/>
+<Annotation Term="SAP__common.QuickInfo" String="Is payer making payment in course of carrying on enterprise"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_IndividualIsUnder18">
+<Annotation Term="SAP__common.Label" String="Individual"/>
+<Annotation Term="SAP__common.Heading" String="Is an individual under 18 and payment does not exceed $"/>
+<Annotation Term="SAP__common.QuickInfo" String="Is an individual under 18 and payment does not exceed $350"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_PaymentIsExceeding75">
+<Annotation Term="SAP__common.Label" String="Payment does not exc"/>
+<Annotation Term="SAP__common.Heading" String="The payment does not exceed $75, excl. GST"/>
+<Annotation Term="SAP__common.QuickInfo" String="The payment does not exceed $75, excl. GST"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_PaymentIsWhollyInputTaxed">
+<Annotation Term="SAP__common.Label" String="Wholly Input Taxed"/>
+<Annotation Term="SAP__common.Heading" String="The supply that the payment relates to is wholly input"/>
+<Annotation Term="SAP__common.QuickInfo" String="The supply that the payment relates to is wholly input taxed"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_PartnerIsSupplyWithoutGain">
+<Annotation Term="SAP__common.Label" String="Individual w/o gain"/>
+<Annotation Term="SAP__common.Heading" String="The supply is made by an individual without gain"/>
+<Annotation Term="SAP__common.QuickInfo" String="The supply is made by an individual without gain"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_SupplierIsEntitledToABN">
+<Annotation Term="SAP__common.Label" String="ABN Eligible"/>
+<Annotation Term="SAP__common.Heading" String="The supplier is not entitled to an ABN"/>
+<Annotation Term="SAP__common.QuickInfo" String="The supplier is not entitled to an ABN"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_PaymentIsIncomeExempted">
+<Annotation Term="SAP__common.Label" String="Payment Exempt"/>
+<Annotation Term="SAP__common.Heading" String="The whole of the payment is exempt income for supplier"/>
+<Annotation Term="SAP__common.QuickInfo" String="The whole of the payment is exempt income."/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_SupplyIsMadeAsPrivateHobby">
+<Annotation Term="SAP__common.Label" String="Hobby"/>
+<Annotation Term="SAP__common.Heading" String="An activity done as a private recreational pursuit"/>
+<Annotation Term="SAP__common.QuickInfo" String="An activity done as a private recreational pursuit"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AU_SupplyMadeIsOfDmstcNature">
+<Annotation Term="SAP__common.Label" String="Domestic"/>
+<Annotation Term="SAP__common.Heading" String="wholly of a private or domestic nature"/>
+<Annotation Term="SAP__common.QuickInfo" String="wholly of a private or domestic nature"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/IsToBeAcceptedAtOrigin">
+<Annotation Term="SAP__common.Label" String="Origin Acceptance"/>
+<Annotation Term="SAP__common.Heading" String="OA"/>
+<Annotation Term="SAP__common.QuickInfo" String="Acceptance At Origin"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WEORA"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPIsEqualizationTaxSubject">
+<Annotation Term="SAP__common.Label" String="Checkbox"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierProfession">
+<Annotation Term="SAP__common.Label" String="Profession"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierIsSubRangeRelevant">
+<Annotation Term="SAP__common.Label" String="VSR relevant"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: vendor sub-range relevant"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LTSNA"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/TrainStationName">
+<Annotation Term="SAP__common.Label" String="Train station"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BAHNS"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/AlternativePayeeIsAllowed">
+<Annotation Term="SAP__common.Label" String="Payee in Document"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Alternative Payee in Document Allowed?"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=XZEMP"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierIsPlantRelevant">
+<Annotation Term="SAP__common.Label" String="Plant level relevant"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: plant level relevant"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WERKR"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierCentralDeletionIsBlock">
+<Annotation Term="SAP__common.Label" String="Central del.block"/>
+<Annotation Term="SAP__common.Heading" String="DeBl"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central deletion block for master record"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NODEL_X"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/SupplierStagingTimeInDays">
+<Annotation Term="SAP__common.Label" String="Staging Time"/>
+<Annotation Term="SAP__common.QuickInfo" String="Staging Time in Days"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WRF_PSCD_MST"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/CollectiveNumberingIsRelevant">
+<Annotation Term="SAP__common.Label" String="Rel. for Coll. No."/>
+<Annotation Term="SAP__common.Heading" String="Cross Docking: Collective Numbering Is Supported"/>
+<Annotation Term="SAP__common.QuickInfo" String="Cross Docking: Relevant for Collective Numbering"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=WRF_SUBMI_RELEVANT"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/BPPanValidFromDate">
+<Annotation Term="SAP__common.Label" String="PAN Valid From Date"/>
+</Annotations>
+<Annotations Target="SAP__self.SuppliersType/District">
+<Annotation Term="SAP__common.Label" String="District"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ORT02_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerName">
+<Annotation Term="SAP__common.Label" String="Name of Customer"/>
+<Annotation Term="SAP__common.Heading" String="Customer"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BPCustomerName">
+<Annotation Term="SAP__common.Label" String="Name of Customer"/>
+<Annotation Term="SAP__common.Heading" String="Customer"/>
+<Annotation Term="SAP__common.QuickInfo" String="Customer Name"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CreationDate">
+<Annotation Term="SAP__common.Label" String="Created On"/>
+<Annotation Term="SAP__common.Heading" String="Date"/>
+<Annotation Term="SAP__common.QuickInfo" String="Record Created On"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ERDAT_RF"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/PostingIsBlocked">
+<Annotation Term="SAP__common.Label" String="Posting Block"/>
+<Annotation Term="SAP__common.Heading" String="B"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central posting block"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SPERB_X"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IsOneTimeAccount">
+<Annotation Term="SAP__common.Label" String="One-time account"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Is the account a one-time account?"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=XCPDK"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/OrganizationBPName1">
+<Annotation Term="SAP__common.Label" String="Name"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NAME1_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/OrganizationBPName2">
+<Annotation Term="SAP__common.Label" String="Name 2"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NAME2_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CityName">
+<Annotation Term="SAP__common.Label" String="City"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ORT01_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/StreetName">
+<Annotation Term="SAP__common.Label" String="Street"/>
+<Annotation Term="SAP__common.QuickInfo" String="Street and House Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STRAS_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/FaxNumber">
+<Annotation Term="SAP__common.Label" String="Fax Number"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=TELFX"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TelephoneNumber1">
+<Annotation Term="SAP__common.Label" String="Telephone 1"/>
+<Annotation Term="SAP__common.QuickInfo" String="First telephone number"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TelephoneNumber2">
+<Annotation Term="SAP__common.Label" String="Telephone 2"/>
+<Annotation Term="SAP__common.QuickInfo" String="Second telephone number"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/VATLiability">
+<Annotation Term="SAP__common.Label" String="Liable for VAT"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=STKZU"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DeletionIndicator">
+<Annotation Term="SAP__common.Label" String="Deletion Flag"/>
+<Annotation Term="SAP__common.Heading" String="DelF"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central Deletion Flag for Master Record"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=LOEVM_X"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/Language">
+<Annotation Term="SAP__common.Label" String="Language Key"/>
+<Annotation Term="SAP__common.Heading" String="Language"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=SPRAS"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/ExpressTrainStationName">
+<Annotation Term="SAP__common.Label" String="Express station"/>
+<Annotation Term="SAP__common.QuickInfo" String="Express train station"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BAHNE"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TrainStationName">
+<Annotation Term="SAP__common.Label" String="Train station"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=BAHNS"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerHasUnloadingPoint">
+<Annotation Term="SAP__common.Label" String="Unloading points"/>
+<Annotation Term="SAP__common.Heading" String="UnlPt"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Unloading points exist"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IsCompetitor">
+<Annotation Term="SAP__common.Label" String="Competitors"/>
+<Annotation Term="SAP__common.Heading" String="C"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Competitor"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/TaxInvoiceRepresentativeName">
+<Annotation Term="SAP__common.Label" String="Rep's Name"/>
+<Annotation Term="SAP__common.Heading" String="Name of Representative"/>
+<Annotation Term="SAP__common.QuickInfo" String="Name of Representative"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=REPRES"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BusinessType">
+<Annotation Term="SAP__common.Label" String="Type of Business"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=GESTYP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IndustryType">
+<Annotation Term="SAP__common.Label" String="Type of Industry"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=INDTYP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/AlternativePayeeIsAllowed">
+<Annotation Term="SAP__common.Label" String="Alt.payer in doc?"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Is an alternative payer allowed in document?"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=XREGU"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/PaymentIsBlockedForCustomer">
+<Annotation Term="SAP__common.Label" String="Payment block"/>
+<Annotation Term="SAP__common.QuickInfo" String="Payment Block"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/IsConsumer">
+<Annotation Term="SAP__common.Label" String="Consumer"/>
+<Annotation Term="SAP__common.QuickInfo" String="Indicator: Consumer"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=DEAR6"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BusinessPartnerName1">
+<Annotation Term="SAP__common.Label" String="Name"/>
+<Annotation Term="SAP__common.QuickInfo" String="Name 1"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_NAME1"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BusinessPartnerName2">
+<Annotation Term="SAP__common.Label" String="Name 2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BusinessPartnerName3">
+<Annotation Term="SAP__common.Label" String="Name 3"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BusinessPartnerName4">
+<Annotation Term="SAP__common.Label" String="Name 4"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BPAddrCityName">
+<Annotation Term="SAP__common.Label" String="City"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_CITY1"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/BPAddrStreetName">
+<Annotation Term="SAP__common.Label" String="Street"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_STREET"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/DistrictName">
+<Annotation Term="SAP__common.Label" String="District"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_CITY2"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/POBoxDeviatingCityName">
+<Annotation Term="SAP__common.Label" String="PO Box City"/>
+<Annotation Term="SAP__common.QuickInfo" String="PO Box city"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=AD_POBXLOC"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerDistict">
+<Annotation Term="SAP__common.Label" String="District"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=ORT02_GP"/>
+</Annotations>
+<Annotations Target="SAP__self.CustomersType/CustomerCentralDeletionIsBlock">
+<Annotation Term="SAP__common.Label" String="Central del.block"/>
+<Annotation Term="SAP__common.Heading" String="DeBl"/>
+<Annotation Term="SAP__common.QuickInfo" String="Central deletion block for master record"/>
+<Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&id=NODEL_X"/>
+</Annotations>
+</Schema>
+</edmx:DataServices>
+</edmx:Edmx>
